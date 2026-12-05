@@ -1,0 +1,23 @@
+# 원작 권리 자산 — 절대 금지
+*.rom
+*.bin
+*.dat
+
+# 롬 zip · 낱개 롬(사라만다 롬 파일 이름은 모두 587 로 시작한다) · 네오지오 BIOS(zip · 낱개)
+*.zip
+587*
+*.sp1
+*.lo
+*.sfix
+*.sm1
+
+# 페이지가 만드는 카트리지(롬 유도 — 올리지 않는다): .neo · zip 안의 MAME · Darksoft 폴더
+*.neo
+MAME/
+Darksoft/
+
+# OS / 에디터
+Thumbs.db
+.DS_Store
+*.swp
+*~
